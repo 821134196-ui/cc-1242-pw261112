@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgeup"
+version = "0.1.0"
+description = "Offline upgrade-bundle planner for edge sites: feasible upgrade/rollback sequences under compatibility windows and unpacked-copy limits, with power-loss safety and no-download diagnosis"
+requires-python = ">=3.9"
+
+[project.scripts]
+edgeup = "edgeup.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["edgeup*"]
